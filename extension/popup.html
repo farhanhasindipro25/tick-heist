@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body{font:13px system-ui;width:260px;margin:12px}
+label{display:block;margin:6px 0 2px;color:#555}
+input,select{width:100%;box-sizing:border-box;padding:4px}
+.row{display:flex;gap:8px;margin-top:10px}
+button{flex:1;padding:7px;font-weight:600;cursor:pointer}
+#start{background:#1a7f37;color:#fff;border:0;border-radius:4px}
+#stop{background:#eee;border:1px solid #ccc;border-radius:4px}
+#status{margin-top:10px;color:#333}
+</style></head><body>
+<label>Film (as on the site)</label><input id="movie">
+<label>Branch</label><input id="branch">
+<label>Seats (site allows up to 10)</label><input id="seats" type="number" min="1" max="10">
+<label>Earliest start time (00:00 = any show)</label><input id="from">
+<label>Format</label><select id="format"><option>any</option><option>2D</option><option>3D</option></select>
+<div class="row"><button id="start">Start</button><button id="stop">Stop</button></div>
+<div id="status"></div>
+<script src="popup.js"></script>
+</body></html>

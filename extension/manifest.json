@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Star Cineplex Ticket Watcher",
+  "version": "1.0",
+  "description": "Finds a show, picks middle seats and takes you to the payment page. Never pays.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Ticket watcher" },
+  "content_scripts": [
+    { "matches": ["https://starcineplex.com/*", "https://www.starcineplex.com/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ]
+}
